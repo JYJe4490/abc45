@@ -21,8 +21,11 @@ def add_to_stage_with_patch():
 def add_all_to_stage():
     print('git add .')
 
+def add_all_commit():
+    print('git commit')
 
-
+def add_commit():
+    print('git adood')
 
 
 if __name__ == '__main__':
